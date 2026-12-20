@@ -1,4 +1,4 @@
-cat > style.css <<'EOF'
+
 * {
     margin: 0;
     padding: 0;
@@ -21,9 +21,7 @@ body {
     align-items: center;
 }
 
-.navbar h2 span {
-    color: #38bdf8;
-}
+.navbar h2 span { color: #38bdf8; }
 
 .navbar ul {
     display: flex;
@@ -37,9 +35,7 @@ body {
     transition: 0.3s;
 }
 
-.navbar a:hover {
-    color: #38bdf8;
-}
+.navbar a:hover { color: #38bdf8; }
 
 .hero {
     min-height: 480px;
@@ -57,9 +53,7 @@ body {
     margin-bottom: 15px;
 }
 
-.hero-content h1 span {
-    color: #38bdf8;
-}
+.hero-content h1 span { color: #38bdf8; }
 
 .hero-content p {
     font-size: 18px;
@@ -76,9 +70,7 @@ body {
     font-weight: bold;
 }
 
-.btn:hover {
-    background: white;
-}
+.btn:hover { background: white; }
 
 .section {
     padding: 65px 8%;
@@ -122,9 +114,7 @@ body {
     margin-bottom: 12px;
 }
 
-.contact {
-    background: #f1f5f9;
-}
+.contact { background: #f1f5f9; }
 
 footer {
     background: #101828;
@@ -145,12 +135,6 @@ footer {
         justify-content: center;
     }
 
-    .hero-content h1 {
-        font-size: 30px;
-    }
-
-    .hero-content p {
-        font-size: 16px;
-    }
+    .hero-content h1 { font-size: 30px; }
+    .hero-content p { font-size: 16px; }
 }
-EOF
