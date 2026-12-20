@@ -1,5 +1,4 @@
-cat > README.md <<'EOF'
-# DevOps Task 6 - Host a Static Website with GitHub Pages
+# DevOps Task 5 - Host a Static Website with GitHub Pages
 
 ## Objective
 Deploy a static HTML website using GitHub Pages.
